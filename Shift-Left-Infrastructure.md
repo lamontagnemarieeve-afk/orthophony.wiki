@@ -13,8 +13,8 @@ Other Shift-Left Infrastructure Missing in This Repo
   adding local storage.
   5. Release hardening: isMinifyEnabled = false and template app/proguard-rules.pro; R8/resource shrinking aren't
   exercised before release.
-  6. Dependency hygiene & security: no Dependabot/Renovate, Gradle dependency verification (gradle/verification-
-  metadata.xml), or vulnerability scanning (e.g., OSV-Scanner).
+  6. ~~Dependency hygiene & security: no Dependabot/Renovate, Gradle dependency verification (gradle/verification-
+  metadata.xml), or vulnerability scanning (e.g., OSV-Scanner)~~.
   7. Automated test coverage & architecture guardrails: no Kover/JaCoCo report and no automated check enforcing that
   domain stays free of android.* imports (e.g., ArchUnit/Konsist or a simple Gradle check).
   8. Local crash-handling & diagnostics hook: no privacy-safe UncaughtExceptionHandler (no third-party crash SDKs per
