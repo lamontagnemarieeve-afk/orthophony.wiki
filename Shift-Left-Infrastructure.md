@@ -6,8 +6,8 @@ Other Shift-Left Infrastructure Missing in This Repo
   assembleDebug (nor instrumented tests on an emulator).
   2. ~~Formatting & static analysis: no .editorconfig, ktlint/spotless, or detekt—style rules live only in AGENTS.md
   and .idea/. Also no .gitattributes (CRLF/LF are mixed across files)~~.
-  3. Strict lint & StrictMode: no lint {} block (e.g., warningsAsErrors, explicit baseline) and no debug StrictMode
-  in OrthophonApplication to catch accidental main-thread disk/network I/O early.
+  3. ~~Strict lint & StrictMode: no lint {} block (e.g., warningsAsErrors, explicit baseline) and no debug StrictMode
+  in OrthophonApplication to catch accidental main-thread disk/network I/O early~~.
   4. Backup/privacy lockdown: android:allowBackup="true" in AndroidManifest.xml still points to empty sample
   app/src/main/res/xml/backup_rules.xml and app/src/main/res/xml/data_extraction_rules.xml—worth locking down before
   adding local storage.
