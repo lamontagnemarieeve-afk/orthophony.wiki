@@ -21,5 +21,5 @@ Other Shift-Left Infrastructure Missing in This Repo
   offline-first rules) or in-app debug log ring buffer sink yet~~.
   9. ~~Localization & a11y gates: French copy currently lives in values/strings.xml rather than values-fr/, with no
   automated translation-completeness check, and no automated Compose accessibility/screenshot tests yet~~.
-  10. Composition root / DI: manual object creation in Composables is fine today, but will make testing and swapping
-  fakes harder as ViewModels and repositories grow.
+  10. ~~Composition root / DI: manual object creation in Composables is fine today, but will make testing and swapping
+  fakes harder as ViewModels and repositories grow~~.
