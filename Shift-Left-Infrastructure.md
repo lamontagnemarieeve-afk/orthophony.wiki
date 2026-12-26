@@ -17,8 +17,8 @@ Other Shift-Left Infrastructure Missing in This Repo
   metadata.xml), or vulnerability scanning (e.g., OSV-Scanner)~~.
   7. ~~Automated test coverage & architecture guardrails: no Kover/JaCoCo report and no automated check enforcing that
   domain stays free of android.* imports (e.g., ArchUnit/Konsist or a simple Gradle check)~~.
-  8. Local crash-handling & diagnostics hook: no privacy-safe UncaughtExceptionHandler (no third-party crash SDKs per
-  offline-first rules) or in-app debug log ring buffer sink yet.
+  8. ~~Local crash-handling & diagnostics hook: no privacy-safe UncaughtExceptionHandler (no third-party crash SDKs per
+  offline-first rules) or in-app debug log ring buffer sink yet~~.
   9. Localization & a11y gates: French copy currently lives in values/strings.xml rather than values-fr/, with no
   automated translation-completeness check, and no automated Compose accessibility/screenshot tests yet.
   10. Composition root / DI: manual object creation in Composables is fine today, but will make testing and swapping
