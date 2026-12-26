@@ -2,8 +2,8 @@ Other Shift-Left Infrastructure Missing in This Repo
 
   Ordered roughly from highest payoff to later-stage:
 
-  1. CI pipeline (no .github/workflows/): PRs aren't automatically gated on testDebugUnitTest, lintDebug, or
-  assembleDebug (nor instrumented tests on an emulator).
+  1. ~~CI pipeline (no .github/workflows/): PRs aren't automatically gated on testDebugUnitTest, lintDebug, or
+  assembleDebug (nor instrumented tests on an emulator)~~.
   2. ~~Formatting & static analysis: no .editorconfig, ktlint/spotless, or detekt—style rules live only in AGENTS.md
   and .idea/. Also no .gitattributes (CRLF/LF are mixed across files)~~.
   3. ~~Strict lint & StrictMode: no lint {} block (e.g., warningsAsErrors, explicit baseline) and no debug StrictMode
